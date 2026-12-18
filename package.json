@@ -11,7 +11,7 @@
   "dependencies": {
     "@fontsource/inter": "^5.2.8",
     "@fontsource/roboto": "^5.2.8",
-    "jspdf": "^3.0.3",
+    "jspdf": "^4.2.1",
     "leaflet": "^1.9.4",
     "lucide-react": "^0.546.0",
     "next": "15.5.31",
@@ -20,7 +20,7 @@
     "react-dom": "19.1.0",
     "react-leaflet": "^5.0.0",
     "svg-to-pdfkit": "github:alafr/SVG-to-PDFKit",
-    "svg2pdf.js": "^2.6.0"
+    "svg2pdf.js": "^2.9.0"
   },
   "devDependencies": {
     "@eslint/eslintrc": "^3",
